@@ -12,14 +12,14 @@ public:
             r = j;
         }
 
-        if((i - 1) >= 0 && land[i - 1][j] == 1){
+        // if((i - 1) >= 0 && land[i - 1][j] == 1){
             
-            dfs(i - 1, j, m, n, b, r, land);
-        }
+        //     dfs(i - 1, j, m, n, b, r, land);
+        // }
 
-        if((j - 1) >= 0 && land[i][j - 1] == 1){
-            dfs(i, j - 1, m, n, b, r, land);
-        }
+        // if((j - 1) >= 0 && land[i][j - 1] == 1){
+        //     dfs(i, j - 1, m, n, b, r, land);
+        // }
 
         if((i + 1) < m && land[i + 1][j] == 1){
             
