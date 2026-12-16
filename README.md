@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3583-count-special-triplets](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3583-count-special-triplets) |
 | [3639-zero-array-transformation-i](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3639-zero-array-transformation-i) |
 | [3660-jump-game-ix](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3660-jump-game-ix) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3307-find-the-maximum-sum-of-node-values) |
 | [3618-find-the-original-typed-string-ii](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3618-find-the-original-typed-string-ii) |
 | [3660-jump-game-ix](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3660-jump-game-ix) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prudhviraj300/LeetCode_Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sorting
 |  |
 | ------- |
